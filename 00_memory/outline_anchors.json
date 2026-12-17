@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-06-16T22:41:40.294485",
+  "total_chapters_target": 857,
+  "total_volumes": 2,
+  "current_chapter": 1,
+  "current_volume": 1,
+  "progress_percent": 0.12,
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "起势卷",
+      "chapter_range": [
+        1,
+        120
+      ],
+      "core_conflict": "主线冲突待细化",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    },
+    {
+      "volume": 3,
+      "title": "幕：卷末反转并埋下跨卷悬念",
+      "chapter_range": [
+        121,
+        240
+      ],
+      "core_conflict": "[ ] 第二卷：扩张卷 - 主线升级",
+      "must_not_reveal": [],
+      "must_achieve": [],
+      "foreshadows_to_plant": []
+    }
+  ],
+  "global_forbidden_reveals": [
+    "终极BOSS身份"
+  ],
+  "mandatory_tension": "至少保留一个未解决冲突进入下一章",
+  "current_node": {
+    "volume": 1,
+    "chapter": 1,
+    "allowed_plot_range": "当前卷允许推进区间：第1-120章的卷内冲突，不得提前收束终局主线",
+    "forbidden_reveals": [
+      "终极BOSS身份"
+    ],
+    "mandatory_tension": "至少保留一个未解决冲突进入下一章"
+  }
+}
